@@ -34,10 +34,12 @@
                     <input type="text" name="name" placeholder="Ana Souza" required id="nome_completo">
                     <p>E-mail corporativo</p>
                     <input type="email" name="email" placeholder="anasouza@empresa.com.br" required id="email">
+                    <p>CPF</p>
+                    <input type="text" name="cpf" placeholder="000.000.000-00" required id="cpf">
+                    <p>Data de nascimento</p>
+                    <input type="text" name="data_nascimento" placeholder="01/01/1990" required id="data_nascimento">
                     <p>Empresa</p>
-                    <input type="text" name="empresa" placeholder="Empresa S.A." required id="empresa">
-                    <p>Cargo</p>
-                    <input type="text" name="cargo" placeholder="Engenheiro(a) de infraestrura" required id="cargo">
+                    <input type="text" name="empresa" placeholder="Nome da empresa" required id="empresa">
                     <p>Senha</p>
                     <input type="password" name="password" placeholder="Senha" required id="password">
                     <p>Confirmar senha</p>
@@ -63,8 +65,8 @@
 
         let nomeUsuario = document.getElementById('nome_completo').value
         let emailUsuario = document.getElementById('email').value          
-        let empresaUsuario = document.getElementById('empresa').value   
-        let cargoUsuario = document.getElementById('cargo').value
+        let cpfUsuario = document.getElementById('cpf').value
+        let dataNascimentoUsuario = document.getElementById('data_nascimento').value
         let senhaUsuario = document.getElementById('password').value
         let confirmSenhaUsuario = document.getElementById('confirm_password').value
         
@@ -76,8 +78,9 @@
             body: JSON.stringify({
                 nome: nomeUsuario,
                 email: emailUsuario,
+                cpf: cpfUsuario,
+                data_nascimento: dataNascimentoUsuario,
                 empresa: empresaUsuario,
-                cargo: cargoUsuario,
                 senha: senhaUsuario
             })
         })
