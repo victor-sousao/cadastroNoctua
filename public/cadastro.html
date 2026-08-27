@@ -3,20 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cadastro.css">
     <title>Cadastro | Noctua</title>
 </head>
 <body>
     <div class="content">
         <div class="left-content">
             <div class="banner">
-                <div class="imagemSlogan"><img src="assets/leftSlogan.png"></div>
+                <div class="imagemSlogan">
+                    <img src="assets/Icon.png">
+                    <div class="textoSlogan">
+                        <div class="noctuaName"><h1>Noctua</h1></div>
+                        <div class="tituloEsquerdo"><h1>Visibilidade total sobre <br> sua infraestrura</h1></div>
+                        <div class="subtituloEsquerdo"><p>Alertas em tempo real. Incidentes detectados antes de impactarem seus usuários.</p></div>
+                        <div class="botaoEsquerdo"><p>Segurança enterprise</p></div>
+                    </div>
+                </div>
             </div>
         </div>
 
         <div class="right-content">
             <div class="form">
-                <a href="/">  Voltar ao site</a>
+                <a href="/" id="voltarSite"> ← Voltar ao site</a>
                 <form action="cadastros.html" method="POST" id="form_cadastro" onsubmit="cadastrar_evento()">
                     <h1>Crie sua conta</h1>
                     <div class="subtitulo"><p>Comece a monitorar sua infraestrutura em minutos.</p></div>
